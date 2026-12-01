@@ -1,11 +1,15 @@
 # 🌻 Sunnybrook Garden
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-2e7d32)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![repo](https://img.shields.io/badge/repo-gardening--game--20261201-4a7a3a)](https://github.com/iosai2035/gardening-game-20261201)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/iosai2035/gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/iosai2035/gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete, original gardening game that plays offline in a desktop browser from its
 own files. Till the soil, plant seeds, water them, and sell the harvest before the
 Harvest Festival on Day 28 — reach **300 coins to win**.
+
+**Play it:** `node serve.ts`, then open http://localhost:8080 — no build step,
+no install, no network needed.
 
 ## How to play
 
